@@ -1,1 +1,3 @@
 Welcome to the Java_hero wiki!
+
+More information here: http://stackoverflow.com/tags/java/info[Stackoverflow wiki]

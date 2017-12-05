@@ -1,3 +1,5 @@
 Welcome to the Java_hero wiki!
 
 More information here: http://stackoverflow.com/tags/java/info[Stackoverflow wiki]
+
+Java 9 official shell interpreter: http://jakubdziworski.github.io/java/2016/07/31/jshell-getting-started-examples.html[JShell getting started]
